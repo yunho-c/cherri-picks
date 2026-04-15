@@ -1,0 +1,11 @@
+#include 'actions/mac'
+
+#define name Open in VS Code
+#define mac true
+#define color blue
+#define from quickactions
+#define quickactions finder, services
+#define inputs file, folder
+#define noinput stopwith "Select one or more files or folders in Finder."
+
+runShellScript("/usr/bin/open -a \"Visual Studio Code\" \"$@\"", ShortcutInput, "/bin/sh", "as arguments")
